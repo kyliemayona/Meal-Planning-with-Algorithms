@@ -1,0 +1,6 @@
+food,serving_size,cost_usd,calories,fat_g,protein_g,carbs_g,max_servings
+White rice (cooked),1 cup,0.5,200,0.4,4.0,44.0,1
+Chicken breast (cooked),3 oz,1.5,150,3.4,27.0,0.0,1
+Eggs,2 large,0.6,144,9.5,12.6,0.8,1
+Oatmeal (dry),1/2 cup,0.4,150,3.0,5.0,27.0,1
+Black beans (cooked),1/2 cup,0.7,114,0.5,8.0,20.0,1

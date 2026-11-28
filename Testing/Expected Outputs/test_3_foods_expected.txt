@@ -1,0 +1,25 @@
+TEST 3 FOODS - EXPECTED OUTPUT
+
+
+Total Food Items: 3
+Total Valid Meal Combinations: 1
+
+
+Expected Meal:
+Selected Foods:
+- White rice (cooked)
+- Chicken breast (cooked)
+- Eggs
+
+
+Cost: $2.60
+Calories: 494
+Fat: 13.3 g
+Protein: 43.6 g
+Carbs: 44.8 g
+
+
+Expected Results:
+- All three algorithms should find the same valid meal
+- All three algorithms should calculate the same nutritional totals
+- No other valid meal combinations should exist

@@ -1,0 +1,21 @@
+TEST 5 FOODS - EXPECTED OUTPUT
+
+
+Total Food Items: 5
+Minimum Food Items Required: 3
+Total Valid Meal Combinations: 16
+
+Expected Results:
+All selected meals must contain at least 3 food items
+No food item can appear more than once in a meal
+All nutritional totals and costs must be calculated correctly
+All three algorithms must use the same 5-food input file
+
+
+Number of Possible Valid Combinations:
+3 food items: 10 combinations
+4 food items: 5 combinations
+5 food items: 1 combination
+
+
+Total: 16 valid combinations
