@@ -1,62 +1,55 @@
 
 
---- Genetic Algorithm Meal Planning Results ---
+========================================
+GENETIC ALGORITHM RUN 1
+========================================
 
-Generation 0: Best Fitness = -0.2182
-Best Ever Fitness = -0.2182
-Generation 20: Best Fitness = -0.1993
-Best Ever Fitness = -0.1993
-Generation 40: Best Fitness = -0.1989
-Best Ever Fitness = -0.1989
-Generation 60: Best Fitness = -0.1989
-Best Ever Fitness = -0.1989
-Generation 80: Best Fitness = -0.1989
-Best Ever Fitness = -0.1989
-Generation 100: Best Fitness = -0.1989
-Best Ever Fitness = -0.1989
-Generation 120: Best Fitness = -0.1944
-Best Ever Fitness = -0.1944
-Generation 140: Best Fitness = -0.1944
-Best Ever Fitness = -0.1944
-Generation 160: Best Fitness = -0.1944
-Best Ever Fitness = -0.1944
-Generation 180: Best Fitness = -0.1944
-Best Ever Fitness = -0.1944
-Generation 200: Best Fitness = -0.1944
-Best Ever Fitness = -0.1944
+Generation 0: Best Fitness = -0.2200
+Best Ever Fitness = -0.2200
+Generation 20: Best Fitness = -0.2005
+Best Ever Fitness = -0.2005
+Generation 40: Best Fitness = -0.1957
+Best Ever Fitness = -0.1957
+Generation 60: Best Fitness = -0.1957
+Best Ever Fitness = -0.1957
+Generation 80: Best Fitness = -0.1957
+Best Ever Fitness = -0.1957
+Generation 100: Best Fitness = -0.1957
+Best Ever Fitness = -0.1957
+Generation 120: Best Fitness = -0.1957
+Best Ever Fitness = -0.1957
+Generation 140: Best Fitness = -0.1957
+Best Ever Fitness = -0.1957
+Generation 160: Best Fitness = -0.1957
+Best Ever Fitness = -0.1957
+Generation 180: Best Fitness = -0.1957
+Best Ever Fitness = -0.1957
+Generation 200: Best Fitness = -0.1957
+Best Ever Fitness = -0.1957
 
-Total unique valid meals found: 1397
+Total unique valid meals found: 1337
 
 Top 8 Meals Found
 
 Meal 1
-Chromosome: [1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0]
-Selected Foods: White rice (cooked), Eggs, Black beans (cooked), Cheddar cheese, Canned tuna (in water)
-Cost: $3.25
-Calories: 673 kcal
-Fat: 20.9 g
-Protein: 53.6 g
-Carbs: 65.2 g
-Fitness Score: -0.1944
+Chromosome: [0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 1]
+Selected Foods: Chicken breast (cooked), Whole wheat bread, Baked potato, Canned tuna (in water), Olive oil
+Cost: $3.90
+Calories: 690 kcal
+Fat: 20.1 g
+Protein: 61.3 g
+Carbs: 65.0 g
+Fitness Score: -0.1957
 Meal 2
-Chromosome: [0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0]
-Selected Foods: Eggs, Banana, Baked potato, Cheddar cheese, Canned tuna (in water)
-Cost: $2.85
-Calories: 625 kcal
-Fat: 20.6 g
-Protein: 47.2 g
-Carbs: 65.2 g
-Fitness Score: -0.1989
+Chromosome: [0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0]
+Selected Foods: Chicken breast (cooked), Eggs, Oatmeal (dry), Baked potato, Canned tuna (in water)
+Cost: $4.05
+Calories: 705 kcal
+Fat: 17.1 g
+Protein: 70.9 g
+Carbs: 64.8 g
+Fitness Score: -0.1982
 Meal 3
-Chromosome: [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0]
-Selected Foods: Eggs, Whole wheat bread, Baked potato, Cheddar cheese, Canned tuna (in water)
-Cost: $3.15
-Calories: 680 kcal
-Fat: 22.2 g
-Protein: 53.9 g
-Carbs: 66.2 g
-Fitness Score: -0.1993
-Meal 4
 Chromosome: [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0]
 Selected Foods: Chicken breast (cooked), Oatmeal (dry), Baked potato, Cheddar cheese, Canned tuna (in water)
 Cost: $3.90
@@ -65,25 +58,91 @@ Fat: 17.1 g
 Protein: 65.3 g
 Carbs: 64.4 g
 Fitness Score: -0.1993
+Meal 4
+Chromosome: [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1]
+Selected Foods: Chicken breast (cooked), Oatmeal (dry), Baked potato, Canned tuna (in water), Olive oil
+Cost: $3.75
+Calories: 680 kcal
+Fat: 21.1 g
+Protein: 58.3 g
+Carbs: 64.0 g
+Fitness Score: -0.2005
 Meal 5
-Chromosome: [0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 0]
-Selected Foods: Oatmeal (dry), Banana, Ground beef (80% lean), Greek yogurt (plain nonfat), Canned tuna (in water)
-Cost: $4.25
-Calories: 665 kcal
-Fat: 19.4 g
-Protein: 67.3 g
-Carbs: 60.0 g
-Fitness Score: -0.1995
+Chromosome: [0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0]
+Selected Foods: Chicken breast (cooked), Whole wheat bread, Ground beef (80% lean), Baked potato
+Cost: $4.20
+Calories: 681 kcal
+Fat: 20.6 g
+Protein: 61.3 g
+Carbs: 65.0 g
+Fitness Score: -0.2019
 Meal 6
-Chromosome: [0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0]
-Selected Foods: Eggs, Black beans (cooked), Baked potato, Greek yogurt (plain nonfat), Cheddar cheese, Canned tuna (in water)
-Cost: $4.30
-Calories: 734 kcal
-Fat: 20.7 g
-Protein: 70.9 g
-Carbs: 64.2 g
-Fitness Score: -0.1999
+Chromosome: [1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1]
+Selected Foods: White rice (cooked), Chicken breast (cooked), Black beans (cooked), Canned tuna (in water), Olive oil
+Cost: $4.00
+Calories: 683 kcal
+Fat: 18.8 g
+Protein: 61.0 g
+Carbs: 64.0 g
+Fitness Score: -0.2024
 Meal 7
+Chromosome: [0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1]
+Selected Foods: Chicken breast (cooked), Whole wheat bread, Banana, Greek yogurt (plain nonfat), Canned tuna (in water), Olive oil
+Cost: $4.60
+Calories: 734 kcal
+Fat: 20.3 g
+Protein: 75.3 g
+Carbs: 61.0 g
+Fitness Score: -0.2027
+Meal 8
+Chromosome: [0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0]
+Selected Foods: Chicken breast (cooked), Whole wheat bread, Baked potato, Cheddar cheese, Canned tuna (in water)
+Cost: $4.05
+Calories: 686 kcal
+Fat: 16.1 g
+Protein: 68.3 g
+Carbs: 65.4 g
+Fitness Score: -0.2029
+
+Execution Time: 0.412236 seconds
+
+----------------------------------------
+END OF RUN 1
+----------------------------------------
+
+
+========================================
+GENETIC ALGORITHM RUN 2
+========================================
+
+Generation 0: Best Fitness = -0.2154
+Best Ever Fitness = -0.2154
+Generation 20: Best Fitness = -0.2003
+Best Ever Fitness = -0.2003
+Generation 40: Best Fitness = -0.2003
+Best Ever Fitness = -0.2003
+Generation 60: Best Fitness = -0.2003
+Best Ever Fitness = -0.2003
+Generation 80: Best Fitness = -0.2003
+Best Ever Fitness = -0.2003
+Generation 100: Best Fitness = -0.2003
+Best Ever Fitness = -0.2003
+Generation 120: Best Fitness = -0.2003
+Best Ever Fitness = -0.2003
+Generation 140: Best Fitness = -0.2003
+Best Ever Fitness = -0.2003
+Generation 160: Best Fitness = -0.2003
+Best Ever Fitness = -0.2003
+Generation 180: Best Fitness = -0.2003
+Best Ever Fitness = -0.2003
+Generation 200: Best Fitness = -0.2003
+Best Ever Fitness = -0.2003
+
+Total unique valid meals found: 965
+
+Top 8 Meals Found
+
+Meal 1
 Chromosome: [0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 1, 0]
 Selected Foods: Chicken breast (cooked), Banana, Ground beef (80% lean), Baked potato, Canned tuna (in water)
 Cost: $4.90
@@ -92,6 +151,171 @@ Fat: 20.0 g
 Protein: 76.6 g
 Carbs: 64.0 g
 Fitness Score: -0.2003
+Meal 2
+Chromosome: [0, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0]
+Selected Foods: Chicken breast (cooked), Whole wheat bread, Peanut butter, Banana, Canned tuna (in water)
+Cost: $3.65
+Calories: 705 kcal
+Fat: 22.8 g
+Protein: 65.3 g
+Carbs: 62.0 g
+Fitness Score: -0.2017
+Meal 3
+Chromosome: [0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0]
+Selected Foods: Chicken breast (cooked), Whole wheat bread, Ground beef (80% lean), Baked potato
+Cost: $4.20
+Calories: 681 kcal
+Fat: 20.6 g
+Protein: 61.3 g
+Carbs: 65.0 g
+Fitness Score: -0.2019
+Meal 4
+Chromosome: [0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 0, 1, 0, 1, 0]
+Selected Foods: Whole wheat bread, Banana, Ground beef (80% lean), Greek yogurt (plain nonfat), Canned tuna (in water)
+Cost: $4.40
+Calories: 675 kcal
+Fat: 18.4 g
+Protein: 70.3 g
+Carbs: 61.0 g
+Fitness Score: -0.2020
+Meal 5
+Chromosome: [0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0]
+Selected Foods: Chicken breast (cooked), Eggs, Whole wheat bread, Baked potato, Canned tuna (in water)
+Cost: $4.20
+Calories: 715 kcal
+Fat: 16.1 g
+Protein: 73.9 g
+Carbs: 65.8 g
+Fitness Score: -0.2030
+Meal 6
+Chromosome: [0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 1, 0]
+Selected Foods: Chicken breast (cooked), Peanut butter, Banana, Baked potato, Canned tuna (in water)
+Cost: $3.65
+Calories: 706 kcal
+Fat: 21.0 g
+Protein: 61.6 g
+Carbs: 71.0 g
+Fitness Score: -0.2045
+Meal 7
+Chromosome: [0, 1, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0]
+Selected Foods: Chicken breast (cooked), Eggs, Banana, Baked potato, Canned tuna (in water)
+Cost: $3.90
+Calories: 660 kcal
+Fat: 14.5 g
+Protein: 67.2 g
+Carbs: 64.8 g
+Fitness Score: -0.2048
+Meal 8
+Chromosome: [0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0]
+Selected Foods: Whole wheat bread, Ground beef (80% lean), Baked potato, Canned tuna (in water)
+Cost: $3.70
+Calories: 631 kcal
+Fat: 18.2 g
+Protein: 56.3 g
+Carbs: 65.0 g
+Fitness Score: -0.2060
+
+Execution Time: 0.447913 seconds
+
+----------------------------------------
+END OF RUN 2
+----------------------------------------
+
+
+========================================
+GENETIC ALGORITHM RUN 3
+========================================
+
+Generation 0: Best Fitness = -0.2361
+Best Ever Fitness = -0.2361
+Generation 20: Best Fitness = -0.2022
+Best Ever Fitness = -0.2022
+Generation 40: Best Fitness = -0.1992
+Best Ever Fitness = -0.1992
+Generation 60: Best Fitness = -0.1982
+Best Ever Fitness = -0.1982
+Generation 80: Best Fitness = -0.1982
+Best Ever Fitness = -0.1982
+Generation 100: Best Fitness = -0.1982
+Best Ever Fitness = -0.1982
+Generation 120: Best Fitness = -0.1982
+Best Ever Fitness = -0.1982
+Generation 140: Best Fitness = -0.1982
+Best Ever Fitness = -0.1982
+Generation 160: Best Fitness = -0.1982
+Best Ever Fitness = -0.1982
+Generation 180: Best Fitness = -0.1982
+Best Ever Fitness = -0.1982
+Generation 200: Best Fitness = -0.1982
+Best Ever Fitness = -0.1982
+
+Total unique valid meals found: 1573
+
+Top 8 Meals Found
+
+Meal 1
+Chromosome: [0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0]
+Selected Foods: Chicken breast (cooked), Eggs, Oatmeal (dry), Baked potato, Canned tuna (in water)
+Cost: $4.05
+Calories: 705 kcal
+Fat: 17.1 g
+Protein: 70.9 g
+Carbs: 64.8 g
+Fitness Score: -0.1982
+Meal 2
+Chromosome: [0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+Selected Foods: Chicken breast (cooked), Eggs, Oatmeal (dry), Whole wheat bread, Canned tuna (in water)
+Cost: $4.05
+Calories: 704 kcal
+Fat: 18.9 g
+Protein: 74.6 g
+Carbs: 55.8 g
+Fitness Score: -0.1992
+Meal 3
+Chromosome: [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0]
+Selected Foods: Chicken breast (cooked), Oatmeal (dry), Baked potato, Cheddar cheese, Canned tuna (in water)
+Cost: $3.90
+Calories: 676 kcal
+Fat: 17.1 g
+Protein: 65.3 g
+Carbs: 64.4 g
+Fitness Score: -0.1993
+Meal 4
+Chromosome: [0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0]
+Selected Foods: Chicken breast (cooked), Oatmeal (dry), Whole wheat bread, Cheddar cheese, Canned tuna (in water)
+Cost: $3.90
+Calories: 675 kcal
+Fat: 18.9 g
+Protein: 69.0 g
+Carbs: 55.4 g
+Fitness Score: -0.2003
+Meal 5
+Chromosome: [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1]
+Selected Foods: Chicken breast (cooked), Oatmeal (dry), Baked potato, Canned tuna (in water), Olive oil
+Cost: $3.75
+Calories: 680 kcal
+Fat: 21.1 g
+Protein: 58.3 g
+Carbs: 64.0 g
+Fitness Score: -0.2005
+Meal 6
+Chromosome: [0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+Selected Foods: Chicken breast (cooked), Eggs, Oatmeal (dry), Whole wheat bread, Greek yogurt (plain nonfat)
+Cost: $4.05
+Calories: 704 kcal
+Fat: 17.9 g
+Protein: 69.6 g
+Carbs: 61.8 g
+Fitness Score: -0.2011
+Meal 7
+Chromosome: [0, 1, 1, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0]
+Selected Foods: Chicken breast (cooked), Eggs, Oatmeal (dry), Whole wheat bread, Greek yogurt (plain nonfat), Canned tuna (in water)
+Cost: $5.05
+Calories: 804 kcal
+Fat: 18.9 g
+Protein: 91.6 g
+Carbs: 61.8 g
+Fitness Score: -0.2012
 Meal 8
 Chromosome: [0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0]
 Selected Foods: Eggs, Oatmeal (dry), Baked potato, Cheddar cheese, Canned tuna (in water)
@@ -102,4 +326,230 @@ Protein: 50.9 g
 Carbs: 65.2 g
 Fitness Score: -0.2013
 
-Execution Time: 0.229912 seconds
+Execution Time: 0.435074 seconds
+
+----------------------------------------
+END OF RUN 3
+----------------------------------------
+
+
+========================================
+GENETIC ALGORITHM RUN 4
+========================================
+
+Generation 0: Best Fitness = -0.2267
+Best Ever Fitness = -0.2267
+Generation 20: Best Fitness = -0.1934
+Best Ever Fitness = -0.1934
+Generation 40: Best Fitness = -0.1927
+Best Ever Fitness = -0.1927
+Generation 60: Best Fitness = -0.1927
+Best Ever Fitness = -0.1927
+Generation 80: Best Fitness = -0.1927
+Best Ever Fitness = -0.1927
+Generation 100: Best Fitness = -0.1927
+Best Ever Fitness = -0.1927
+Generation 120: Best Fitness = -0.1927
+Best Ever Fitness = -0.1927
+Generation 140: Best Fitness = -0.1927
+Best Ever Fitness = -0.1927
+Generation 160: Best Fitness = -0.1927
+Best Ever Fitness = -0.1927
+Generation 180: Best Fitness = -0.1927
+Best Ever Fitness = -0.1927
+Generation 200: Best Fitness = -0.1927
+Best Ever Fitness = -0.1927
+
+Total unique valid meals found: 1274
+
+Top 8 Meals Found
+
+Meal 1
+Chromosome: [0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 0, 1, 0]
+Selected Foods: Black beans (cooked), Whole wheat bread, Peanut butter, Greek yogurt (plain nonfat), Canned tuna (in water)
+Cost: $3.60
+Calories: 664 kcal
+Fat: 19.5 g
+Protein: 62.0 g
+Carbs: 61.0 g
+Fitness Score: -0.1927
+Meal 2
+Chromosome: [0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 1, 0, 1, 0]
+Selected Foods: Whole wheat bread, Peanut butter, Banana, Greek yogurt (plain nonfat), Canned tuna (in water)
+Cost: $3.15
+Calories: 655 kcal
+Fat: 19.4 g
+Protein: 55.3 g
+Carbs: 68.0 g
+Fitness Score: -0.1934
+Meal 3
+Chromosome: [0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0, 1, 0]
+Selected Foods: Oatmeal (dry), Black beans (cooked), Peanut butter, Greek yogurt (plain nonfat), Canned tuna (in water)
+Cost: $3.45
+Calories: 654 kcal
+Fat: 20.5 g
+Protein: 59.0 g
+Carbs: 60.0 g
+Fitness Score: -0.1967
+Meal 4
+Chromosome: [0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 1, 0, 1, 0]
+Selected Foods: Oatmeal (dry), Whole wheat bread, Peanut butter, Greek yogurt (plain nonfat), Canned tuna (in water)
+Cost: $3.30
+Calories: 700 kcal
+Fat: 22.0 g
+Protein: 59.0 g
+Carbs: 68.0 g
+Fitness Score: -0.1999
+Meal 5
+Chromosome: [0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0]
+Selected Foods: Chicken breast (cooked), Oatmeal (dry), Whole wheat bread, Cheddar cheese, Canned tuna (in water)
+Cost: $3.90
+Calories: 675 kcal
+Fat: 18.9 g
+Protein: 69.0 g
+Carbs: 55.4 g
+Fitness Score: -0.2003
+Meal 6
+Chromosome: [0, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0]
+Selected Foods: Chicken breast (cooked), Whole wheat bread, Peanut butter, Banana, Canned tuna (in water)
+Cost: $3.65
+Calories: 705 kcal
+Fat: 22.8 g
+Protein: 65.3 g
+Carbs: 62.0 g
+Fitness Score: -0.2017
+Meal 7
+Chromosome: [0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 0, 1, 0, 1, 0]
+Selected Foods: Whole wheat bread, Banana, Ground beef (80% lean), Greek yogurt (plain nonfat), Canned tuna (in water)
+Cost: $4.40
+Calories: 675 kcal
+Fat: 18.4 g
+Protein: 70.3 g
+Carbs: 61.0 g
+Fitness Score: -0.2020
+Meal 8
+Chromosome: [0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 1]
+Selected Foods: Chicken breast (cooked), Whole wheat bread, Banana, Greek yogurt (plain nonfat), Canned tuna (in water), Olive oil
+Cost: $4.60
+Calories: 734 kcal
+Fat: 20.3 g
+Protein: 75.3 g
+Carbs: 61.0 g
+Fitness Score: -0.2027
+
+Execution Time: 0.385776 seconds
+
+----------------------------------------
+END OF RUN 4
+----------------------------------------
+
+
+========================================
+GENETIC ALGORITHM RUN 5
+========================================
+
+Generation 0: Best Fitness = -0.2029
+Best Ever Fitness = -0.2029
+Generation 20: Best Fitness = -0.1989
+Best Ever Fitness = -0.1989
+Generation 40: Best Fitness = -0.1989
+Best Ever Fitness = -0.1989
+Generation 60: Best Fitness = -0.1989
+Best Ever Fitness = -0.1989
+Generation 80: Best Fitness = -0.1989
+Best Ever Fitness = -0.1989
+Generation 100: Best Fitness = -0.1989
+Best Ever Fitness = -0.1989
+Generation 120: Best Fitness = -0.1989
+Best Ever Fitness = -0.1989
+Generation 140: Best Fitness = -0.1989
+Best Ever Fitness = -0.1989
+Generation 160: Best Fitness = -0.1989
+Best Ever Fitness = -0.1989
+Generation 180: Best Fitness = -0.1989
+Best Ever Fitness = -0.1989
+Generation 200: Best Fitness = -0.1989
+Best Ever Fitness = -0.1989
+
+Total unique valid meals found: 1169
+
+Top 8 Meals Found
+
+Meal 1
+Chromosome: [0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0]
+Selected Foods: Eggs, Banana, Baked potato, Cheddar cheese, Canned tuna (in water)
+Cost: $2.85
+Calories: 625 kcal
+Fat: 20.6 g
+Protein: 47.2 g
+Carbs: 65.2 g
+Fitness Score: -0.1989
+Meal 2
+Chromosome: [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0]
+Selected Foods: Eggs, Whole wheat bread, Baked potato, Cheddar cheese, Canned tuna (in water)
+Cost: $3.15
+Calories: 680 kcal
+Fat: 22.2 g
+Protein: 53.9 g
+Carbs: 66.2 g
+Fitness Score: -0.1993
+Meal 3
+Chromosome: [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0]
+Selected Foods: Chicken breast (cooked), Oatmeal (dry), Baked potato, Cheddar cheese, Canned tuna (in water)
+Cost: $3.90
+Calories: 676 kcal
+Fat: 17.1 g
+Protein: 65.3 g
+Carbs: 64.4 g
+Fitness Score: -0.1993
+Meal 4
+Chromosome: [0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0]
+Selected Foods: Eggs, Black beans (cooked), Baked potato, Greek yogurt (plain nonfat), Cheddar cheese, Canned tuna (in water)
+Cost: $4.30
+Calories: 734 kcal
+Fat: 20.7 g
+Protein: 70.9 g
+Carbs: 64.2 g
+Fitness Score: -0.1999
+Meal 5
+Chromosome: [0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 1, 0]
+Selected Foods: Chicken breast (cooked), Banana, Ground beef (80% lean), Baked potato, Canned tuna (in water)
+Cost: $4.90
+Calories: 726 kcal
+Fat: 20.0 g
+Protein: 76.6 g
+Carbs: 64.0 g
+Fitness Score: -0.2003
+Meal 6
+Chromosome: [0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0]
+Selected Foods: Eggs, Oatmeal (dry), Baked potato, Cheddar cheese, Canned tuna (in water)
+Cost: $3.00
+Calories: 670 kcal
+Fat: 23.2 g
+Protein: 50.9 g
+Carbs: 65.2 g
+Fitness Score: -0.2013
+Meal 7
+Chromosome: [0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0]
+Selected Foods: Chicken breast (cooked), Oatmeal (dry), Whole wheat bread, Greek yogurt (plain nonfat), Cheddar cheese
+Cost: $3.90
+Calories: 675 kcal
+Fat: 17.9 g
+Protein: 64.0 g
+Carbs: 61.4 g
+Fitness Score: -0.2022
+Meal 8
+Chromosome: [0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 0]
+Selected Foods: Chicken breast (cooked), Whole wheat bread, Baked potato, Cheddar cheese, Canned tuna (in water)
+Cost: $4.05
+Calories: 686 kcal
+Fat: 16.1 g
+Protein: 68.3 g
+Carbs: 65.4 g
+Fitness Score: -0.2029
+
+Execution Time: 0.387624 seconds
+
+----------------------------------------
+END OF RUN 5
+----------------------------------------

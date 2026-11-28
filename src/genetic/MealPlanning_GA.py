@@ -4,7 +4,7 @@ from pathlib import Path
 import random
 from contextlib import redirect_stdout
 
-CSV_FILE = Path(__file__).resolve().parents[2] / "meal_planning_15_foods.csv" # Locate CSV file in project directory
+CSV_FILE = Path(__file__).resolve().parents[2] / "meal_planning_main_input.csv" # Locate CSV file in project directory
 
 def load_foods():
    foods = []
@@ -203,11 +203,23 @@ def main():
    print(f"\nExecution Time: {end_time - start_time:.6f} seconds")
 
 if __name__ == "__main__":
-   results_folder = Path(__file__).resolve().parents[2] / "MainResults"
+   results_folder = Path(__file__).resolve().parents[2] / "Results" / "mainResults"
    results_file = results_folder / "genetic_main_results.txt"
+
+   number_of_runs = 5 # because of the randomness, we want to run this algorithm 5 times
+
    with open(results_file, "a", encoding="utf-8") as file:
-      with redirect_stdout(file):
-         print(f"\n\n--- Genetic Algorithm Meal Planning Results ---\n")
-         main()
-   print("Results saved to MainResults/genetic_main_results.txt")
+      for run_number in range(1, number_of_runs + 1):
+         with redirect_stdout(file):
+            print("\n\n========================================")
+            print("GENETIC ALGORITHM RUN", run_number)
+            print("========================================\n")
+
+            main()
+
+            print("\n----------------------------------------")
+            print("END OF RUN", run_number)
+            print("----------------------------------------")
+            
+   print("Results saved to genetic_main_results.txt")
    
