@@ -212,6 +212,8 @@ with open(r"C:\Users\ivett\OneDrive\Documents\Algorithms\Meal-Planning-with-Algo
             # displaying the total points from all 5 categories
             file.write("Total Points: " + str(score) + "\n\n")
 
+            file.write("****************************************************\n\n")
+
             meal_number += 1 # next meal number
 
     # displaying execution time
