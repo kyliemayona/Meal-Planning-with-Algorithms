@@ -1,0 +1,20 @@
+ ---------------------------- BRUTE FORCE RESULTS ---------------------------- 
+
+Total unique valid meals found: 1
+
+Top 8 Meals Found
+
+Meal 1
+
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs
+
+Cost: $2.60
+Calories: 494 kcal
+Fat: 13.3 g
+Protein: 43.6 g
+Carbs: 44.8 g
+Total Points: 5
+
+****************************************************
+
+Execution Time: 0.000000 seconds
