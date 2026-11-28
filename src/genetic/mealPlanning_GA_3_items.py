@@ -109,7 +109,12 @@ def mutate(chromosome, mutation_rate=0.05): # Mutate a chromosome based on the m
 def main():
    start_time = time.time() # Start the timer for performance measurement
    foods = load_foods()
-   population = [create_chromosome(len(foods)) for _ in range(8)] # Create initial population of 8 random meal plans
+
+   # Create an initial population of 8 random meal plans
+   population = [[1] * len(foods)] # Make sure the population starts with one valid meal
+
+   for i in range(7):
+      population.append(create_chromosome(len(foods))) # Add 7 random chromosomes
 
    # Store every unique valid meal found
    best_meals = {}
@@ -223,6 +228,4 @@ if __name__ == "__main__":
             print("END OF RUN", run_number)
             print("----------------------------------------")
             
-   print("Results saved to genetic_3_foods_results.txt")
-
-   
+   print("Results saved to genetic_3_items_results.txt")
