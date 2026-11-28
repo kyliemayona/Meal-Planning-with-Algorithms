@@ -1,0 +1,180 @@
+
+
+========================================
+GENETIC ALGORITHM RUN 1
+========================================
+
+Generation 0: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 20: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 40: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 60: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 80: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 100: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 120: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 140: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 160: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 180: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 200: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+
+Total unique valid meals found: 1
+
+Top 8 Meals Found
+
+Meal 1
+Chromosome: [1, 1, 1]
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs
+Cost: $2.60
+Calories: 494 kcal
+Fat: 13.3 g
+Protein: 43.6 g
+Carbs: 44.8 g
+Fitness Score: -0.3806
+
+Execution Time: 0.015911 seconds
+
+----------------------------------------
+END OF RUN 1
+----------------------------------------
+
+
+========================================
+GENETIC ALGORITHM RUN 2
+========================================
+
+Generation 0: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 20: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 40: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 60: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 80: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 100: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 120: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 140: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 160: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 180: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 200: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+
+Total unique valid meals found: 1
+
+Top 8 Meals Found
+
+Meal 1
+Chromosome: [1, 1, 1]
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs
+Cost: $2.60
+Calories: 494 kcal
+Fat: 13.3 g
+Protein: 43.6 g
+Carbs: 44.8 g
+Fitness Score: -0.3806
+
+Execution Time: 0.015825 seconds
+
+----------------------------------------
+END OF RUN 2
+----------------------------------------
+
+
+========================================
+GENETIC ALGORITHM RUN 3
+========================================
+
+No valid meals found.
+
+Total unique valid meals found: 0
+
+Top 8 Meals Found
+
+
+Execution Time: 0.000000 seconds
+
+----------------------------------------
+END OF RUN 3
+----------------------------------------
+
+
+========================================
+GENETIC ALGORITHM RUN 4
+========================================
+
+Generation 0: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 20: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 40: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 60: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 80: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 100: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 120: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 140: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 160: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 180: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+Generation 200: Best Fitness = -0.3806
+Best Ever Fitness = -0.3806
+
+Total unique valid meals found: 1
+
+Top 8 Meals Found
+
+Meal 1
+Chromosome: [1, 1, 1]
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs
+Cost: $2.60
+Calories: 494 kcal
+Fat: 13.3 g
+Protein: 43.6 g
+Carbs: 44.8 g
+Fitness Score: -0.3806
+
+Execution Time: 0.016076 seconds
+
+----------------------------------------
+END OF RUN 4
+----------------------------------------
+
+
+========================================
+GENETIC ALGORITHM RUN 5
+========================================
+
+No valid meals found.
+
+Total unique valid meals found: 0
+
+Top 8 Meals Found
+
+
+Execution Time: 0.000000 seconds
+
+----------------------------------------
+END OF RUN 5
+----------------------------------------
