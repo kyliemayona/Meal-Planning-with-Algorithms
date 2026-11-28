@@ -21,7 +21,7 @@ number_of_meals = 8
 foods = []
 
 #locate csv file
-csv_file = Path(__file__).resolve().parents[2] / "meal_planning_15_foods.csv"
+csv_file = Path(__file__).resolve().parents[2] / "meal_planning_main_input.csv"
 
 #read csv file
 with open(csv_file, "r", newline="", encoding="utf-8-sig") as file:

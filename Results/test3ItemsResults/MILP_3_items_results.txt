@@ -1,0 +1,24 @@
+No more optimal meals found.
+Solver status: Infeasible
+
+Top Meal Combinations
+------------------------------
+
+Meal 1 - Best Meal
+White rice (cooked)
+Chicken breast (cooked)
+Eggs
+Number of food items: 3
+Cost: $ 2.6
+Calories: 494.0
+Fat: 13.3 grams
+Carbohydrates: 44.8 grams
+Protein: 43.6 grams
+Calorie deviation: 171.0
+Fat deviation: 6.7 grams
+Carbohydrate deviation: 20.2 grams
+Score: 0.380582
+------------------------------
+
+Number of meals found: 1
+Execution time: 4.315334 seconds
