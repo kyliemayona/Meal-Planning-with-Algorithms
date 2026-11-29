@@ -110,9 +110,10 @@ A research article named *Manageability Challenges for Knowledge Incorporation i
 
 ### Research Articles
 
-- [Computer-based dietary menu planning - ScienceDirect](https://www.sciencedirect.com/)
-- [A Review on Genetic Algorithms: Past, Present, and Future - PMC](https://pmc.ncbi.nlm.nih.gov/)
-- [Manageability Challenges for Knowledge Incorporation in Genetic Algorithms: A Study Using the Meal Planning Problem - EUDL](https://eudl.eu/)
+- https://labs.acme.byu.edu/Volume2/GeneticAlgorithms/GeneticAlgorithms.html
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7599983/?
+- https://www.fda.gov/food/nutrition-facts-label/calories-nutrition-facts-label
+
 
 ## Group Expectations
 
