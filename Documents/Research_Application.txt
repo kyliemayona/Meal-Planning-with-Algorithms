@@ -43,3 +43,25 @@ MILP         |     1.96154         |         0.192683
 Since our experiment was limited to the 15-food dataset, the findings demonstrate 
 performance under these specific conditions rather than showing how the 
 algorithms scale to larger problems.
+
+Additional Genetic Algorithm Results:
+GENETIC ALGORITHM - 10 TRIAL EXPERIMENT
+
+Run    Execution Time    Best Objective Score
+1      0.258925 s        0.192683
+2      0.210968 s        0.192683
+3      0.212246 s        0.195677
+4      0.210760 s        0.192683
+5      0.206731 s        0.192683
+6      0.204784 s        0.198244
+7      0.204419 s        0.194450
+8      0.206126 s        0.192683
+9      0.204969 s        0.198901
+10     0.216505 s        0.195677
+
+SUMMARY
+
+Average Execution Time: 0.213643 seconds
+Average Objective Score: 0.194636
+Best Objective Score:    0.192683
+Worst Objective Score:   0.198901
