@@ -113,6 +113,8 @@ A research article named *Manageability Challenges for Knowledge Incorporation i
 - https://labs.acme.byu.edu/Volume2/GeneticAlgorithms/GeneticAlgorithms.html
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC7599983/?
 - https://www.fda.gov/food/nutrition-facts-label/calories-nutrition-facts-label
+- https://www.coin-or.org/pulp/guides/how_to_configure_solvers.html?
+- https://neos-guide.org/case-studies/om/the-diet-problem/
 
 
 ## Group Expectations
