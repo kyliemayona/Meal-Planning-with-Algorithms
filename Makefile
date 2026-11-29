@@ -13,13 +13,13 @@ help:
 
 # Run Genetic Algorithm
 genetic:
-	$(PYTHON) src/genetic/MealPlanning_GA.py
+	$(PYTHON) src/genetic/MealPlanning_GA_main.py
 
 # Run Brute Force Algorithm
 brute:
-	$(PYTHON) src/brute_force/mealPlanning_BF.py
+	$(PYTHON) src/brute_force/mealPlanning_BF_main.py
 
 milp:
-	$(PYTHON) src/milp/MealPlanning_MILP.py
+	$(PYTHON) src/milp/MealPlanning_MILP_main.py
 
 all: brute genetic milp
