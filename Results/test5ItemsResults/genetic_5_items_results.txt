@@ -1,23 +1,136 @@
+
+
 ========================================
 GENETIC ALGORITHM RUN 1
 ========================================
 
 Generation 0: Best Fitness = -0.3424
 Best Ever Fitness = -0.3424
-Generation 20: Best Fitness = -0.2758
-Best Ever Fitness = -0.2758
-Generation 40: Best Fitness = -0.2758
-Best Ever Fitness = -0.2758
-Generation 60: Best Fitness = -0.2758
-Best Ever Fitness = -0.2758
-Generation 80: Best Fitness = -0.2758
-Best Ever Fitness = -0.2758
-Generation 100: Best Fitness = -0.2758
-Best Ever Fitness = -0.2758
-Generation 120: Best Fitness = -0.2758
-Best Ever Fitness = -0.2758
-Generation 140: Best Fitness = -0.2758
-Best Ever Fitness = -0.2758
+Generation 20: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 40: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 60: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 80: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 100: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 120: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 140: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 160: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 180: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 200: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+
+Total unique valid meals found: 15
+
+Top 8 Meals Found
+
+Meal 1
+Chromosome: [1, 1, 1, 1, 0]
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Oatmeal (dry)
+Cost: $3.00
+Calories: 644 kcal
+Fat: 16.3 g
+Protein: 48.6 g
+Carbs: 71.8 g
+Fitness Score: -0.2547
+Meal 2
+Chromosome: [1, 1, 1, 0, 1]
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Black beans (cooked)
+Cost: $3.30
+Calories: 608 kcal
+Fat: 13.8 g
+Protein: 51.6 g
+Carbs: 64.8 g
+Fitness Score: -0.2758
+Meal 3
+Chromosome: [0, 1, 1, 1, 1]
+Selected Foods: Chicken breast (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
+Cost: $3.20
+Calories: 558 kcal
+Fat: 16.4 g
+Protein: 52.6 g
+Carbs: 47.8 g
+Fitness Score: -0.3082
+Meal 4
+Chromosome: [1, 1, 1, 1, 1]
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
+Cost: $3.70
+Calories: 758 kcal
+Fat: 16.8 g
+Protein: 56.6 g
+Carbs: 91.8 g
+Fitness Score: -0.3424
+Meal 5
+Chromosome: [1, 0, 1, 1, 0]
+Selected Foods: White rice (cooked), Eggs, Oatmeal (dry)
+Cost: $1.50
+Calories: 494 kcal
+Fat: 12.9 g
+Protein: 21.6 g
+Carbs: 71.8 g
+Fitness Score: -0.3481
+Meal 6
+Chromosome: [1, 1, 1, 0, 0]
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs
+Cost: $2.60
+Calories: 494 kcal
+Fat: 13.3 g
+Protein: 43.6 g
+Carbs: 44.8 g
+Fitness Score: -0.3671
+Meal 7
+Chromosome: [1, 0, 1, 0, 1]
+Selected Foods: White rice (cooked), Eggs, Black beans (cooked)
+Cost: $1.80
+Calories: 458 kcal
+Fat: 10.4 g
+Protein: 24.6 g
+Carbs: 64.8 g
+Fitness Score: -0.3692
+Meal 8
+Chromosome: [1, 0, 1, 1, 1]
+Selected Foods: White rice (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
+Cost: $2.20
+Calories: 608 kcal
+Fat: 13.4 g
+Protein: 29.6 g
+Carbs: 91.8 g
+Fitness Score: -0.3799
+
+Execution Time: 0.021466 seconds
+
+----------------------------------------
+END OF RUN 1
+----------------------------------------
+
+
+========================================
+GENETIC ALGORITHM RUN 2
+========================================
+
+Generation 0: Best Fitness = -0.3082
+Best Ever Fitness = -0.3082
+Generation 20: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 40: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 60: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 80: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 100: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 120: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 140: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
 Generation 160: Best Fitness = -0.2547
 Best Ever Fitness = -0.2547
 Generation 180: Best Fitness = -0.2547
@@ -102,118 +215,7 @@ Protein: 29.6 g
 Carbs: 91.8 g
 Fitness Score: -0.3799
 
-Execution Time: 0.041581 seconds
-
-----------------------------------------
-END OF RUN 1
-----------------------------------------
-
-
-========================================
-GENETIC ALGORITHM RUN 2
-========================================
-
-Generation 0: Best Fitness = -0.3424
-Best Ever Fitness = -0.3424
-Generation 20: Best Fitness = -0.2547
-Best Ever Fitness = -0.2547
-Generation 40: Best Fitness = -0.2547
-Best Ever Fitness = -0.2547
-Generation 60: Best Fitness = -0.2547
-Best Ever Fitness = -0.2547
-Generation 80: Best Fitness = -0.2547
-Best Ever Fitness = -0.2547
-Generation 100: Best Fitness = -0.2547
-Best Ever Fitness = -0.2547
-Generation 120: Best Fitness = -0.2547
-Best Ever Fitness = -0.2547
-Generation 140: Best Fitness = -0.2547
-Best Ever Fitness = -0.2547
-Generation 160: Best Fitness = -0.2547
-Best Ever Fitness = -0.2547
-Generation 180: Best Fitness = -0.2547
-Best Ever Fitness = -0.2547
-Generation 200: Best Fitness = -0.2547
-Best Ever Fitness = -0.2547
-
-Total unique valid meals found: 12
-
-Top 8 Meals Found
-
-Meal 1
-Chromosome: [1, 1, 1, 1, 0]
-Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Oatmeal (dry)
-Cost: $3.00
-Calories: 644 kcal
-Fat: 16.3 g
-Protein: 48.6 g
-Carbs: 71.8 g
-Fitness Score: -0.2547
-Meal 2
-Chromosome: [1, 1, 1, 0, 1]
-Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Black beans (cooked)
-Cost: $3.30
-Calories: 608 kcal
-Fat: 13.8 g
-Protein: 51.6 g
-Carbs: 64.8 g
-Fitness Score: -0.2758
-Meal 3
-Chromosome: [0, 1, 1, 1, 1]
-Selected Foods: Chicken breast (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
-Cost: $3.20
-Calories: 558 kcal
-Fat: 16.4 g
-Protein: 52.6 g
-Carbs: 47.8 g
-Fitness Score: -0.3082
-Meal 4
-Chromosome: [1, 1, 1, 1, 1]
-Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
-Cost: $3.70
-Calories: 758 kcal
-Fat: 16.8 g
-Protein: 56.6 g
-Carbs: 91.8 g
-Fitness Score: -0.3424
-Meal 5
-Chromosome: [1, 0, 1, 1, 0]
-Selected Foods: White rice (cooked), Eggs, Oatmeal (dry)
-Cost: $1.50
-Calories: 494 kcal
-Fat: 12.9 g
-Protein: 21.6 g
-Carbs: 71.8 g
-Fitness Score: -0.3481
-Meal 6
-Chromosome: [1, 1, 1, 0, 0]
-Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs
-Cost: $2.60
-Calories: 494 kcal
-Fat: 13.3 g
-Protein: 43.6 g
-Carbs: 44.8 g
-Fitness Score: -0.3671
-Meal 7
-Chromosome: [1, 0, 1, 1, 1]
-Selected Foods: White rice (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
-Cost: $2.20
-Calories: 608 kcal
-Fat: 13.4 g
-Protein: 29.6 g
-Carbs: 91.8 g
-Fitness Score: -0.3799
-Meal 8
-Chromosome: [0, 1, 1, 1, 0]
-Selected Foods: Chicken breast (cooked), Eggs, Oatmeal (dry)
-Cost: $2.50
-Calories: 444 kcal
-Fat: 15.9 g
-Protein: 44.6 g
-Carbs: 27.8 g
-Fitness Score: -0.3995
-
-Execution Time: 0.054180 seconds
+Execution Time: 0.021724 seconds
 
 ----------------------------------------
 END OF RUN 2
@@ -324,7 +326,7 @@ Protein: 29.6 g
 Carbs: 91.8 g
 Fitness Score: -0.3799
 
-Execution Time: 0.048769 seconds
+Execution Time: 0.021199 seconds
 
 ----------------------------------------
 END OF RUN 3
@@ -335,121 +337,10 @@ END OF RUN 3
 GENETIC ALGORITHM RUN 4
 ========================================
 
-Generation 0: Best Fitness = -0.3424
-Best Ever Fitness = -0.3424
-Generation 20: Best Fitness = -0.3082
-Best Ever Fitness = -0.3082
-Generation 40: Best Fitness = -0.3082
-Best Ever Fitness = -0.3082
-Generation 60: Best Fitness = -0.3082
-Best Ever Fitness = -0.3082
-Generation 80: Best Fitness = -0.3082
-Best Ever Fitness = -0.3082
-Generation 100: Best Fitness = -0.3082
-Best Ever Fitness = -0.3082
-Generation 120: Best Fitness = -0.3082
-Best Ever Fitness = -0.3082
-Generation 140: Best Fitness = -0.2758
+Generation 0: Best Fitness = -0.2758
 Best Ever Fitness = -0.2758
-Generation 160: Best Fitness = -0.2758
+Generation 20: Best Fitness = -0.2758
 Best Ever Fitness = -0.2758
-Generation 180: Best Fitness = -0.2758
-Best Ever Fitness = -0.2758
-Generation 200: Best Fitness = -0.2547
-Best Ever Fitness = -0.2547
-
-Total unique valid meals found: 16
-
-Top 8 Meals Found
-
-Meal 1
-Chromosome: [1, 1, 1, 1, 0]
-Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Oatmeal (dry)
-Cost: $3.00
-Calories: 644 kcal
-Fat: 16.3 g
-Protein: 48.6 g
-Carbs: 71.8 g
-Fitness Score: -0.2547
-Meal 2
-Chromosome: [1, 1, 1, 0, 1]
-Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Black beans (cooked)
-Cost: $3.30
-Calories: 608 kcal
-Fat: 13.8 g
-Protein: 51.6 g
-Carbs: 64.8 g
-Fitness Score: -0.2758
-Meal 3
-Chromosome: [0, 1, 1, 1, 1]
-Selected Foods: Chicken breast (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
-Cost: $3.20
-Calories: 558 kcal
-Fat: 16.4 g
-Protein: 52.6 g
-Carbs: 47.8 g
-Fitness Score: -0.3082
-Meal 4
-Chromosome: [1, 1, 1, 1, 1]
-Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
-Cost: $3.70
-Calories: 758 kcal
-Fat: 16.8 g
-Protein: 56.6 g
-Carbs: 91.8 g
-Fitness Score: -0.3424
-Meal 5
-Chromosome: [1, 0, 1, 1, 0]
-Selected Foods: White rice (cooked), Eggs, Oatmeal (dry)
-Cost: $1.50
-Calories: 494 kcal
-Fat: 12.9 g
-Protein: 21.6 g
-Carbs: 71.8 g
-Fitness Score: -0.3481
-Meal 6
-Chromosome: [1, 1, 1, 0, 0]
-Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs
-Cost: $2.60
-Calories: 494 kcal
-Fat: 13.3 g
-Protein: 43.6 g
-Carbs: 44.8 g
-Fitness Score: -0.3671
-Meal 7
-Chromosome: [1, 0, 1, 0, 1]
-Selected Foods: White rice (cooked), Eggs, Black beans (cooked)
-Cost: $1.80
-Calories: 458 kcal
-Fat: 10.4 g
-Protein: 24.6 g
-Carbs: 64.8 g
-Fitness Score: -0.3692
-Meal 8
-Chromosome: [1, 0, 1, 1, 1]
-Selected Foods: White rice (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
-Cost: $2.20
-Calories: 608 kcal
-Fat: 13.4 g
-Protein: 29.6 g
-Carbs: 91.8 g
-Fitness Score: -0.3799
-
-Execution Time: 0.029554 seconds
-
-----------------------------------------
-END OF RUN 4
-----------------------------------------
-
-
-========================================
-GENETIC ALGORITHM RUN 5
-========================================
-
-Generation 0: Best Fitness = -0.3424
-Best Ever Fitness = -0.3424
-Generation 20: Best Fitness = -0.2547
-Best Ever Fitness = -0.2547
 Generation 40: Best Fitness = -0.2547
 Best Ever Fitness = -0.2547
 Generation 60: Best Fitness = -0.2547
@@ -546,7 +437,118 @@ Protein: 29.6 g
 Carbs: 91.8 g
 Fitness Score: -0.3799
 
-Execution Time: 0.057507 seconds
+Execution Time: 0.022724 seconds
+
+----------------------------------------
+END OF RUN 4
+----------------------------------------
+
+
+========================================
+GENETIC ALGORITHM RUN 5
+========================================
+
+Generation 0: Best Fitness = -0.3082
+Best Ever Fitness = -0.3082
+Generation 20: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 40: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 60: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 80: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 100: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 120: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 140: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 160: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 180: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+Generation 200: Best Fitness = -0.2547
+Best Ever Fitness = -0.2547
+
+Total unique valid meals found: 15
+
+Top 8 Meals Found
+
+Meal 1
+Chromosome: [1, 1, 1, 1, 0]
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Oatmeal (dry)
+Cost: $3.00
+Calories: 644 kcal
+Fat: 16.3 g
+Protein: 48.6 g
+Carbs: 71.8 g
+Fitness Score: -0.2547
+Meal 2
+Chromosome: [1, 1, 1, 0, 1]
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Black beans (cooked)
+Cost: $3.30
+Calories: 608 kcal
+Fat: 13.8 g
+Protein: 51.6 g
+Carbs: 64.8 g
+Fitness Score: -0.2758
+Meal 3
+Chromosome: [0, 1, 1, 1, 1]
+Selected Foods: Chicken breast (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
+Cost: $3.20
+Calories: 558 kcal
+Fat: 16.4 g
+Protein: 52.6 g
+Carbs: 47.8 g
+Fitness Score: -0.3082
+Meal 4
+Chromosome: [1, 1, 1, 1, 1]
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
+Cost: $3.70
+Calories: 758 kcal
+Fat: 16.8 g
+Protein: 56.6 g
+Carbs: 91.8 g
+Fitness Score: -0.3424
+Meal 5
+Chromosome: [1, 0, 1, 1, 0]
+Selected Foods: White rice (cooked), Eggs, Oatmeal (dry)
+Cost: $1.50
+Calories: 494 kcal
+Fat: 12.9 g
+Protein: 21.6 g
+Carbs: 71.8 g
+Fitness Score: -0.3481
+Meal 6
+Chromosome: [1, 1, 1, 0, 0]
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs
+Cost: $2.60
+Calories: 494 kcal
+Fat: 13.3 g
+Protein: 43.6 g
+Carbs: 44.8 g
+Fitness Score: -0.3671
+Meal 7
+Chromosome: [1, 0, 1, 0, 1]
+Selected Foods: White rice (cooked), Eggs, Black beans (cooked)
+Cost: $1.80
+Calories: 458 kcal
+Fat: 10.4 g
+Protein: 24.6 g
+Carbs: 64.8 g
+Fitness Score: -0.3692
+Meal 8
+Chromosome: [1, 0, 1, 1, 1]
+Selected Foods: White rice (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
+Cost: $2.20
+Calories: 608 kcal
+Fat: 13.4 g
+Protein: 29.6 g
+Carbs: 91.8 g
+Fitness Score: -0.3799
+
+Execution Time: 0.020723 seconds
 
 ----------------------------------------
 END OF RUN 5

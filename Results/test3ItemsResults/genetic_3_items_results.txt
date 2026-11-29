@@ -41,7 +41,7 @@ Protein: 43.6 g
 Carbs: 44.8 g
 Fitness Score: -0.3806
 
-Execution Time: 0.016207 seconds
+Execution Time: 0.016655 seconds
 
 ----------------------------------------
 END OF RUN 1
@@ -89,7 +89,7 @@ Protein: 43.6 g
 Carbs: 44.8 g
 Fitness Score: -0.3806
 
-Execution Time: 0.016156 seconds
+Execution Time: 0.033088 seconds
 
 ----------------------------------------
 END OF RUN 2
@@ -137,7 +137,7 @@ Protein: 43.6 g
 Carbs: 44.8 g
 Fitness Score: -0.3806
 
-Execution Time: 0.016180 seconds
+Execution Time: 0.016742 seconds
 
 ----------------------------------------
 END OF RUN 3
@@ -185,7 +185,7 @@ Protein: 43.6 g
 Carbs: 44.8 g
 Fitness Score: -0.3806
 
-Execution Time: 0.016109 seconds
+Execution Time: 0.016571 seconds
 
 ----------------------------------------
 END OF RUN 4
@@ -233,7 +233,7 @@ Protein: 43.6 g
 Carbs: 44.8 g
 Fitness Score: -0.3806
 
-Execution Time: 0.016110 seconds
+Execution Time: 0.017312 seconds
 
 ----------------------------------------
 END OF RUN 5
