@@ -1,4 +1,5 @@
 # name of csv file: meal_planning_15_foods.csv CHANGED: meal_planning_main_input.csv
+# how to run: python mealPlanning_BF_main.py
 
 import csv # will be using csv files
 from itertools import combinations # built in python module that provides a combination tool which will be useful
@@ -10,7 +11,7 @@ start_time = time.time() # adding this here at the start
 food_items = []
 
 # opening csv file
-with open("../../meal_planning_main_input.csv", "r") as file: # read mode. forgot that the csv file is in main project folder(2 folders back)
+with open("meal_planning_main_input.csv", "r") as file: # read mode. forgot that the csv file is in main project folder(2 folders back). jk running it from main project folder
 
     reader = csv.DictReader(file) # csv.DictReader(file) lets me access csv info using column names
 
@@ -156,7 +157,7 @@ eighth_score = ranked_meals[7][1] # using the sorted list. using [7] because pyt
 end_time = time.time()
 execution_time = end_time - start_time
 
-with open("../../Results/mainResults/brute_force_main_results.txt", "w") as file: # opening a file in write mode because im sending the results to it
+with open("Results/mainResults/brute_force_main_results.txt", "w") as file: # opening a file in write mode because im sending the results to it
 # r tells python that backslashes are regular characters (no longer needed because i realized that copying the path would only work on my computer)
     # title:)
     file.write(" ---------------------------- BRUTE FORCE RESULTS ---------------------------- \n\n")
