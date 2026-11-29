@@ -17,4 +17,4 @@ Total Points: 5
 
 ****************************************************
 
-Execution Time: 0.000000 seconds
+Execution Time: 0.010137 seconds

@@ -108,4 +108,4 @@ Total Points: 42
 
 ****************************************************
 
-Execution Time: 0.028355 seconds
+Execution Time: 0.016125 seconds
