@@ -1,0 +1,45 @@
+- Research Question and Testing -
+
+In our Proposal our research question was, “How does the density of strict constraint 
+boundaries affect the branching complexity and pruning efficiency of the 
+Branch and Bound algorithm?”
+
+As our project developed, we ended up focusing on comnparing the three algorithms
+overall performance.
+
+With that in mind, our new research question is "How do Brute Force, Genetic Algorithm,
+and Mixed Integer Linear Programming (MILP) compare in execution time and solution
+quality when optimizing meal combinations using the same 15-food dataset?
+
+All three algorithms were tested using the same 15 food dataset.
+
+The shared objectives:
+    Calories: Target of 665
+    Fat: Target of 20 grams
+    Carbohydrates: Target of 65 grams
+    Protein: Maximize
+    Cost: Minimize
+    Minimum food items: 3
+
+Each scoring category was assigned a weight of 20%.
+
+The algorithms were compared using execution time and solution quality,
+measured by their objective scores.
+
+Brute Force and MILP were executed once each, while the Genetic Algorithm was 
+executed 10 times using different random seeds to account for its randomized behavior.
+
+The Genetic Algorithm used a population size of 50, a mutation rate of 5%, and 200 generations.
+
+Results:
+
+Algorithm       Execution Time          Best objective score
+--------------------------------------------------------------
+Brute Force  |     0.173878        |         0.192683
+Genetic      |     0.213643        |         0.192683
+MILP         |     1.96154         |         0.192683
+--------------------------------------------------------------
+
+Since our experiment was limited to the 15-food dataset, the findings demonstrate 
+performance under these specific conditions rather than showing how the 
+algorithms scale to larger problems.
