@@ -1,0 +1,111 @@
+ ---------------------------- BRUTE FORCE RESULTS ---------------------------- 
+
+Total unique valid meals found: 16
+
+Top 8 Meals Found
+
+Meal 1
+
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Oatmeal (dry)
+
+Cost: $3.00
+Calories: 644 kcal
+Fat: 16.3 g
+Protein: 48.6 g
+Carbs: 71.8 g
+Total Points: 25
+
+****************************************************
+
+Meal 2
+
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Black beans (cooked)
+
+Cost: $3.30
+Calories: 608 kcal
+Fat: 13.8 g
+Protein: 51.6 g
+Carbs: 64.8 g
+Total Points: 27
+
+****************************************************
+
+Meal 3
+
+Selected Foods: Chicken breast (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
+
+Cost: $3.20
+Calories: 558 kcal
+Fat: 16.4 g
+Protein: 52.6 g
+Carbs: 47.8 g
+Total Points: 31
+
+****************************************************
+
+Meal 4
+
+Selected Foods: White rice (cooked), Chicken breast (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
+
+Cost: $3.70
+Calories: 758 kcal
+Fat: 16.8 g
+Protein: 56.6 g
+Carbs: 91.8 g
+Total Points: 36
+
+****************************************************
+
+Meal 5
+
+Selected Foods: White rice (cooked), Eggs, Oatmeal (dry)
+
+Cost: $1.50
+Calories: 494 kcal
+Fat: 12.9 g
+Protein: 21.6 g
+Carbs: 71.8 g
+Total Points: 39
+
+****************************************************
+
+Meal 6
+
+Selected Foods: White rice (cooked), Eggs, Oatmeal (dry), Black beans (cooked)
+
+Cost: $2.20
+Calories: 608 kcal
+Fat: 13.4 g
+Protein: 29.6 g
+Carbs: 91.8 g
+Total Points: 39
+
+****************************************************
+
+Meal 7
+
+Selected Foods: White rice (cooked), Eggs, Black beans (cooked)
+
+Cost: $1.80
+Calories: 458 kcal
+Fat: 10.4 g
+Protein: 24.6 g
+Carbs: 64.8 g
+Total Points: 42
+
+****************************************************
+
+Meal 8
+
+Selected Foods: White rice (cooked), Chicken breast (cooked), Oatmeal (dry)
+
+Cost: $2.40
+Calories: 500 kcal
+Fat: 6.8 g
+Protein: 36.0 g
+Carbs: 71.0 g
+Total Points: 42
+
+****************************************************
+
+Execution Time: 0.028355 seconds

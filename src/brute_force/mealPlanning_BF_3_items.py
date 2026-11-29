@@ -1,4 +1,4 @@
-# name of csv file: meal_planning_15_foods.csv . 
+# name of csv file: test_3_foods.csv
 
 import csv # will be using csv files
 from itertools import combinations # built in python module that provides a combination tool which will be useful
