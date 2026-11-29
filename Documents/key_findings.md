@@ -6,4 +6,4 @@
 
 **3. MILP had the slowest execution time**, even though it used a more advanced optimazation approach. Shows that a more advanced algorithm does not necesarrily guarantee faster execution.
 
-**4. The Genetic Algorithm produced different results across repeated tests.** For the 5-food test, it found between 12 and 16 unique meals accross 5 runs.
+**4. The Genetic Algorithm produced different results across repeated tests.** For the 5-food test, it found between 13 and 15 unique meals accross 5 runs.

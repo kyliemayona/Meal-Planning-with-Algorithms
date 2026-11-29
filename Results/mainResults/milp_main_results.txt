@@ -148,4 +148,4 @@ Score: 0.198669
 ------------------------------
 
 Number of meals found: 8
-Execution time: 1.96154 seconds
+Execution time: 5.049855 seconds
