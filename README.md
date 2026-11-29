@@ -71,7 +71,8 @@ MILP: python src/milp/MealPlanning_MILP_main.py
 
 **Input:** test_3_foods.csv
 **Brute Force Output:** 
- ---------------------------- BRUTE FORCE RESULTS ---------------------------- 
+
+BRUTE FORCE RESULTS:
 
 Total unique valid meals found: 1
 
@@ -90,14 +91,16 @@ Total Points: 5
 
 
 Execution Time: 0.000000 seconds
- --------------------------------------------------------------------------------
+
+END BRUTE FORCE RESULT
 
 **MILP Output**
+
 No more optimal meals found.
 Solver status: Infeasible
 
 Top Meal Combinations
- ------------------------------
+
 
 Meal 1 - Best Meal
 White rice (cooked)
@@ -113,10 +116,12 @@ Calorie deviation: 171.0
 Fat deviation: 6.7 grams
 Carbohydrate deviation: 20.2 grams
 Score: 0.380582
- ------------------------------
+
 
 Number of meals found: 1
 Execution time: 4.315334 seconds
+
+END MILP OUTPUT
 
 The MILP algorithm found the only valid meal combination. After adding a constraint to prevent the same combination from being selected again, the solver could not find another valid meal.
 
