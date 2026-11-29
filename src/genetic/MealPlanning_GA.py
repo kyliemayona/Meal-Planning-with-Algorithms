@@ -1,3 +1,7 @@
+# Sources:
+   # https://pmc.ncbi.nlm.nih.gov/articles/PMC7599983/?
+   # https://labs.acme.byu.edu/Volume2/GeneticAlgorithms/GeneticAlgorithms.html
+
 import time
 import csv
 from pathlib import Path
