@@ -1,5 +1,13 @@
 - Kylie Maynard -
 
+sources
+
+- https://pubmed.ncbi.nlm.nih.gov/8399108/
+
+- https://www.coin-or.org/pulp/guides/how_to_configure_solvers.html?
+
+- https://neos-guide.org/case-studies/om/the-diet-problem/
+
 Meal Requirements: 
 - Use the same CSV file as the brute-force and genetic algorithms.
 
