@@ -1,0 +1,120 @@
+ ---------------------------- BRUTE FORCE RESULTS ----------------------------
+
+Input: meal_planning_main_input.csv
+Total unique valid meals found: 32647
+
+Top 8 Meals Found (including ties)
+
+Meal 1
+
+Selected Foods: Black beans (cooked), Whole wheat bread, Peanut butter, Greek yogurt (plain nonfat), Canned tuna (in water)
+
+Cost: $3.60
+Calories: 664 kcal
+Fat: 19.5 g
+Protein: 62.0 g
+Carbs: 61.0 g
+Fitness Score: -0.192683
+Objective Score: 0.192683
+
+****************************************************
+
+Meal 2
+
+Selected Foods: Whole wheat bread, Peanut butter, Banana, Greek yogurt (plain nonfat), Canned tuna (in water)
+
+Cost: $3.15
+Calories: 655 kcal
+Fat: 19.4 g
+Protein: 55.3 g
+Carbs: 68.0 g
+Fitness Score: -0.193379
+Objective Score: 0.193379
+
+****************************************************
+
+Meal 3
+
+Selected Foods: Oatmeal (dry), Peanut butter, Banana, Greek yogurt (plain nonfat), Canned tuna (in water)
+
+Cost: $3.00
+Calories: 645 kcal
+Fat: 20.4 g
+Protein: 52.3 g
+Carbs: 67.0 g
+Fitness Score: -0.193854
+Objective Score: 0.193854
+
+****************************************************
+
+Meal 4
+
+Selected Foods: White rice (cooked), Eggs, Black beans (cooked), Cheddar cheese, Canned tuna (in water)
+
+Cost: $3.25
+Calories: 673 kcal
+Fat: 20.9 g
+Protein: 53.6 g
+Carbs: 65.2 g
+Fitness Score: -0.194450
+Objective Score: 0.194450
+
+****************************************************
+
+Meal 5
+
+Selected Foods: Chicken breast (cooked), Whole wheat bread, Baked potato, Canned tuna (in water), Olive oil
+
+Cost: $3.90
+Calories: 690 kcal
+Fat: 20.1 g
+Protein: 61.3 g
+Carbs: 65.0 g
+Fitness Score: -0.195677
+Objective Score: 0.195677
+
+****************************************************
+
+Meal 6
+
+Selected Foods: Oatmeal (dry), Black beans (cooked), Peanut butter, Greek yogurt (plain nonfat), Canned tuna (in water)
+
+Cost: $3.45
+Calories: 654 kcal
+Fat: 20.5 g
+Protein: 59.0 g
+Carbs: 60.0 g
+Fitness Score: -0.196678
+Objective Score: 0.196678
+
+****************************************************
+
+Meal 7
+
+Selected Foods: Chicken breast (cooked), Eggs, Oatmeal (dry), Baked potato, Canned tuna (in water)
+
+Cost: $4.05
+Calories: 705 kcal
+Fat: 17.1 g
+Protein: 70.9 g
+Carbs: 64.8 g
+Fitness Score: -0.198244
+Objective Score: 0.198244
+
+****************************************************
+
+Meal 8
+
+Selected Foods: Chicken breast (cooked), Black beans (cooked), Peanut butter, Baked potato, Canned tuna (in water)
+
+Cost: $4.10
+Calories: 715 kcal
+Fat: 21.1 g
+Protein: 68.3 g
+Carbs: 64.0 g
+Fitness Score: -0.198669
+Objective Score: 0.198669
+
+****************************************************
+
+Execution Time: 0.203388 seconds
